@@ -9,7 +9,7 @@
 
 <!-- RL agents animation (self-hosted SVG) -->
 <p align="center">
-  <img src="assets/rl-agents.svg" alt="Reinforcement learning agents building toward a reward" width="100%" />
+  <img src="assets/rl-agents.svg" alt="Robots placing bricks to spell JUAN" width="100%" />
 </p>
 
 <p align="center">
