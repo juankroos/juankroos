@@ -9,7 +9,7 @@
 
 <!-- RL agents animation (self-hosted SVG) -->
 <p align="center">
-  <img src="assets/rl-agents.svg" alt="One-wheel bot dancing and dodging falling bricks" width="100%" />
+  <img src="assets/rl-agents.svg?v=2" alt="One-wheel bot dancing and dodging falling bricks" width="100%" />
 </p>
 
 <p align="center">
