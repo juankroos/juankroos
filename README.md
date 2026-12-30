@@ -1,10 +1,15 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:1C3C3C&height=200&section=header&text=Juan%20%7C%20juankroos&fontColor=ffffff&fontSize=50&animation=fadeIn&desc=AI%20Engineer%20·%20Multi-Agent%20Systems%20·%20Applied%20ML&descAlignY=62&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:1C3C3C&height=230&section=header&text=Juan%20%7C%20juankroos&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20·%20Multi-Agent%20Systems%20·%20Applied%20ML&descAlignY=56&descSize=20" width="100%" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Building+AI+agents+that+do+real+work;Multi-agent+systems+%7C+LLM+automation+%7C+ML;From+song+genomes+to+sign+language;Douala%2C+Cameroon+%F0%9F%87%A8%F0%9F%87%B2" alt="Typing SVG" />
+</p>
+
+<!-- RL agents animation (self-hosted SVG) -->
+<p align="center">
+  <img src="assets/rl-agents.svg" alt="Reinforcement learning agents building toward a reward" width="100%" />
 </p>
 
 <p align="center">
