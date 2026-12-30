@@ -5,7 +5,7 @@
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.240;0.245;0.400;0.430;1" dur="8.0s" repeatCount="indefinite"/><rect x="-12" y="-24" width="24" height="24" rx="3" fill="#bb9af7"/><rect x="-12" y="-24" width="24" height="6" rx="3" fill="#fff" opacity="0.18"/></g><g transform="" opacity="0"><animateTransform attributeName="transform" type="translate" values="490 -250;490 -250;490 0;490 0" keyTimes="0;0.460;0.620;1" dur="8.0s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.460;0.465;0.620;0.650;1" dur="8.0s" repeatCount="indefinite"/><rect x="-12" y="-24" width="24" height="24" rx="3" fill="#2ac3de"/><rect x="-12" y="-24" width="24" height="6" rx="3" fill="#fff" opacity="0.18"/></g><g transform="" opacity="0"><animateTransform attributeName="transform" type="translate" values="355 -250;355 -250;355 0;355 0" keyTimes="0;0.680;0.840;1" dur="8.0s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.680;0.685;0.840;0.870;1" dur="8.0s" repeatCount="indefinite"/><rect x="-12" y="-24" width="24" height="24" rx="3" fill="#9ece6a"/><rect x="-12" y="-24" width="24" height="6" rx="3" fill="#fff" opacity="0.18"/></g><g transform="translate(355,196)"><animateTransform attributeName="transform" type="translate"
-      values="355 0;355 0;490 0;490 0;355 0;355 0;490 0;490 0;355 0;355 0"
+      values="355 196;355 196;490 196;490 196;355 196;355 196;490 196;490 196;355 196;355 196"
       keyTimes="0;.14;.26;.40;.52;.62;.74;.84;.95;1" dur="8.0s" repeatCount="indefinite" calcMode="spline"
       keySplines="0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .2 1;0 0 1 1"/>
     <g>
