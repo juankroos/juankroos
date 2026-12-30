@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:1C3C3C&height=230&section=header&text=Juan%20%7C%20juankroos&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20·%20Multi-Agent%20Systems%20·%20Applied%20ML&descAlignY=56&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:1C3C3C&height=230&section=header&text=Juan%20%7C%20juankroos&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20·%20Multi-Agent%20Systems%20·%20Reinforcement%20Learning&descAlignY=56&descSize=19" width="100%" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <!-- RL agents animation (self-hosted SVG) -->
 <p align="center">
-  <img src="assets/rl-agents.svg" alt="Robots placing bricks to spell JUAN" width="100%" />
+  <img src="assets/rl-agents.svg" alt="One-wheel bot dancing and dodging falling bricks" width="100%" />
 </p>
 
 <p align="center">
