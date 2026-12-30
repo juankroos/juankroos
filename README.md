@@ -108,7 +108,7 @@ I like problems where the physics or the maths matters as much as the model.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=juankroos&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=juankroos&theme=tokyonight&hide_border=true" height="165" alt="streak" />
+  <img src="https://streak-stats.demolab.com/?user=juankroos&theme=tokyonight&hide_border=true&mode=daily" height="165" alt="streak" />
 </p>
 
 <p align="center">
